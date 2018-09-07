@@ -1,5 +1,11 @@
-# Selected Publications from JJ Contreras #
+# Selected Works from JJ Contreras #
 
+## Selected Projects ##
+* [Situational Strategic Planning](http://planificacion.cenditel.gob.ve/proyectos/planificacion-estrategica-situacional-para-la-apn/). Currently the system is in use by the National Public Administration of Venezuela. It was developed mainly in Drupal. My involvement was until April 2017.
+* [Cumaco - Open Terrestrial Digital Television](http://cumaco.cenditel.gob.ve/). Several softwares developed for the deployment of the Open Terrestrial Digital Television in Venezuela.They were developed mainly in Python-Django and Ginga-NCL.My Involvement was until April 2017.
+
+
+## Selected Publications ##
 * [Seguridad Informatica y La Identidad Digital Fundamentos y Aportes](http://wiki.cenditel.gob.ve/wiki/jcontreras?action=AttachFile&do=view&target=Seguridad_Informatica_e_Identidad_Digital)
 * [Reflexiones sobre el Impacto Transformador de las Tecnologias Libres. A propósito del Infogobierno en Venezuela](http://www.cenditel.gob.ve/static/biblioteca/2013/rittl/rittl.pdf)
 * [Ensayo sobre la Gestión del Centro Nacional de Desarrollo e Investigación en Tecnologías Libres](https://convite.cenditel.gob.ve/revistaclic/index.php/revistaclic/article/view/912/877/)
