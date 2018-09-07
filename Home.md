@@ -2,8 +2,8 @@
 
 ## Selected Projects ##
 * [Situational Strategic Planning](http://planificacion.cenditel.gob.ve/proyectos/planificacion-estrategica-situacional-para-la-apn/). Currently the system is in use by the National Public Administration of Venezuela. It was developed mainly in Drupal. My involvement was until April 2017.
-* [Cumaco - Open Terrestrial Digital Television](http://cumaco.cenditel.gob.ve/). Several softwares developed for the deployment of the Open Terrestrial Digital Television in Venezuela.They were developed mainly in Python-Django and Ginga-NCL.My Involvement was until April 2017.
-
+* [Cumaco - Open Terrestrial Digital Television](http://cumaco.cenditel.gob.ve/). Several softwares developed for the deployment of the Open Terrestrial Digital Television in Venezuela.They were built mainly in Python-Django and Ginga-NCL. My Involvement was until April 2017.
+* [Venezuela Productive Map](http://mpv.cenditel.gob.ve/). Several softwares developed for the industrial and productive Planning.They were built mainly in Python-Django and C++. My Involvement was until April 2017.
 
 ## Selected Publications ##
 * [Seguridad Informatica y La Identidad Digital Fundamentos y Aportes](http://wiki.cenditel.gob.ve/wiki/jcontreras?action=AttachFile&do=view&target=Seguridad_Informatica_e_Identidad_Digital)
